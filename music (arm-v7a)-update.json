@@ -1,6 +1,6 @@
 {
-  "version": "v9.35.54 (patches 2.7.0.mpp)",
-  "versionCode": 169,
-  "zipUrl": "https://github.com/NoName-exe/revanced-extended/releases/download/169/youtube-music-morphe-module-v9.35.54-arm-v7a.zip",
+  "version": "v9.35.54 (patches 2.8.0.mpp)",
+  "versionCode": 170,
+  "zipUrl": "https://github.com/NoName-exe/revanced-extended/releases/download/170/youtube-music-morphe-module-v9.35.54-arm-v7a.zip",
   "changelog": "https://raw.githubusercontent.com/NoName-exe/revanced-extended/update/build.md"
 }
